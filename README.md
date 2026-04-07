@@ -126,6 +126,14 @@ DESKTOP-J44NOEQ / Windows 11 (v10.0.26200)
   [中] 密码最短长度为 0 → net accounts /minpwlen:8
 ```
 
-## 许可证
+## 版权声明
 
-MIT License
+Copyright (c) 2026 [Aidan-996](https://github.com/Aidan-996)
+
+本项目采用 MIT License 开源许可证。
+
+**请尊重原创，转载或二次开发请保留原作者信息。**
+
+- 作者：[Aidan-996](https://github.com/Aidan-996)
+- 仓库：[Windows_Auto_Inspection](https://github.com/Aidan-996/Windows_Auto_Inspection)
+- 如有问题或建议，欢迎提交 [Issue](https://github.com/Aidan-996/Windows_Auto_Inspection/issues)
