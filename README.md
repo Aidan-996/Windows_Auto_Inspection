@@ -126,6 +126,14 @@ DESKTOP-J44NOEQ / Windows 11 (v10.0.26200)
   [中] 密码最短长度为 0 → net accounts /minpwlen:8
 ```
 
+## Contributing | 参与贡献
+
+欢迎提交 Issue 和 Pull Request！详见 [CONTRIBUTING.md](CONTRIBUTING.md)
+
+```
+Fork → Clone → Branch → Commit → Push → Pull Request
+```
+
 ## 版权声明
 
 Copyright (c) 2026 [Aidan-996](https://github.com/Aidan-996)
